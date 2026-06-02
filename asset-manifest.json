@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/FitZone/static/css/main.58929468.css",
+    "main.js": "/FitZone/static/js/main.1b10516e.js",
+    "index.html": "/FitZone/index.html",
+    "main.58929468.css.map": "/FitZone/static/css/main.58929468.css.map",
+    "main.1b10516e.js.map": "/FitZone/static/js/main.1b10516e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.58929468.css",
+    "static/js/main.1b10516e.js"
+  ]
+}
